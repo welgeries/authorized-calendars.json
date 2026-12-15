@@ -1,0 +1,3718 @@
+{
+  "version": 1,
+  "generatedAt": "2026-04-02T22:26:47Z",
+  "calendars": [
+    {
+      "boardName": "TDSB Elementary",
+      "schoolYear": "2025-2026",
+      "sourceFilename": "tdsb_2025_2026.csv",
+      "notes": "Bundled approved calendar",
+      "entries": [
+        {
+          "date": "2025-09-02",
+          "cycleDay": 1,
+          "notes": "First day of school"
+        },
+        {
+          "date": "2025-09-03",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-04",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-05",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-08",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-09",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-10",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-11",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-12",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-15",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-16",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-17",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-18",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-19",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-22",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-23",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-24",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-25",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-29",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-30",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-01",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-02",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-03",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-06",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-07",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-08",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-09",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-14",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-15",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-16",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-17",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-20",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-21",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-22",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-23",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-24",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-27",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-28",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-29",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-30",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-31",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-03",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-04",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-05",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-06",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-07",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-10",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-11",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-12",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-13",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-17",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-18",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-19",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-20",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-21",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-24",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-25",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-26",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-27",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-28",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-01",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-02",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-03",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-04",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-05",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-08",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-09",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-10",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-11",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-12",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-15",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-16",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-17",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-18",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-19",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-05",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-06",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-07",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-08",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-09",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-12",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-13",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-14",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-15",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-19",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-20",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-21",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-22",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-23",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-26",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-27",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-28",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-29",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-30",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-02",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-03",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-04",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-05",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-06",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-09",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-10",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-11",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-12",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-17",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-18",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-19",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-20",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-23",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-24",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-25",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-26",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-27",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-02",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-03",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-04",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-05",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-06",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-09",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-10",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-11",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-12",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-13",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-23",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-24",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-25",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-26",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-27",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-30",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-31",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-01",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-02",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-07",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-08",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-09",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-10",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-13",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-14",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-15",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-16",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-17",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-20",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-21",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-22",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-23",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-24",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-27",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-28",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-29",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-30",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-01",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-04",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-05",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-06",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-07",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-08",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-11",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-12",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-13",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-14",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-15",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-19",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-20",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-21",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-22",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-25",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-26",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-27",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-28",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-29",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-01",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-02",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-03",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-04",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-08",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-09",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-10",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-11",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-12",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-15",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-16",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-17",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-18",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-19",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-22",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-23",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-24",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-25",
+          "cycleDay": 2,
+          "notes": "Last day of school"
+        }
+      ]
+    },
+    {
+      "boardName": "YRDSB Elementary",
+      "schoolYear": "2025-2026",
+      "sourceFilename": "yrdsb_2025_2026.csv",
+      "notes": "Bundled approved calendar",
+      "entries": [
+        {
+          "date": "2025-09-02",
+          "cycleDay": 1,
+          "notes": "First day of school"
+        },
+        {
+          "date": "2025-09-03",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-04",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-05",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-08",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-09",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-10",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-11",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-12",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-15",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-16",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-17",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-18",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-19",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-22",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-23",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-24",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-25",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-29",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-30",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-01",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-02",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-03",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-06",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-07",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-08",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-09",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-10",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-14",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-15",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-16",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-17",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-20",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-21",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-22",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-23",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-27",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-28",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-29",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-30",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-31",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-03",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-04",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-05",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-06",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-07",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-10",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-11",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-12",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-13",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-14",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-17",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-18",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-19",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-20",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-24",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-25",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-26",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-27",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-28",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-01",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-02",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-03",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-04",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-05",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-08",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-09",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-10",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-11",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-12",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-15",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-16",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-17",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-18",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-19",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-05",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-06",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-07",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-08",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-09",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-12",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-13",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-14",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-15",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-19",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-20",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-21",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-22",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-23",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-26",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-27",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-28",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-29",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-02",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-03",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-04",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-05",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-06",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-09",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-10",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-11",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-12",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-13",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-17",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-18",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-19",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-20",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-23",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-24",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-25",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-26",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-27",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-02",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-03",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-04",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-05",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-06",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-09",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-10",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-11",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-12",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-13",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-23",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-24",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-25",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-26",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-27",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-30",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-31",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-01",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-02",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-07",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-08",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-09",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-10",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-13",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-14",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-15",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-16",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-17",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-20",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-21",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-22",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-23",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-24",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-27",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-28",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-29",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-30",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-01",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-04",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-05",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-06",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-07",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-08",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-11",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-12",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-13",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-14",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-15",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-19",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-20",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-21",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-22",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-25",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-26",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-27",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-28",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-29",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-01",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-02",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-03",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-04",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-08",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-09",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-10",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-11",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-12",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-15",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-16",
+          "cycleDay": 5,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-17",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-18",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-19",
+          "cycleDay": 3,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-22",
+          "cycleDay": 4,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-23",
+          "cycleDay": 5,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "boardName": "TDSB Secondary",
+      "schoolYear": "2025-2026",
+      "sourceFilename": "tdsb_secondary_2025_2026.csv",
+      "notes": "Bundled approved calendar",
+      "entries": [
+        {
+          "date": "2025-09-02",
+          "cycleDay": 2,
+          "notes": "First day of school"
+        },
+        {
+          "date": "2025-09-03",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-04",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-05",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-08",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-09",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-10",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-11",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-12",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-15",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-16",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-17",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-18",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-19",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-22",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-23",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-24",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-25",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-29",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-30",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-01",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-02",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-03",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-06",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-07",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-08",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-09",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-14",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-15",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-16",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-17",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-20",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-21",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-22",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-23",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-24",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-27",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-28",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-29",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-30",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-31",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-03",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-04",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-05",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-06",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-07",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-10",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-11",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-12",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-13",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-17",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-18",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-19",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-20",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-21",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-24",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-25",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-26",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-27",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-28",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-01",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-02",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-03",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-04",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-05",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-08",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-09",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-10",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-11",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-12",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-15",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-16",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-17",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-18",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-19",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-05",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-06",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-07",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-08",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-09",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-12",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-13",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-14",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-15",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-16",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-19",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-20",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-28",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-30",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-02",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-03",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-04",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-05",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-06",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-09",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-10",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-11",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-12",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-17",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-18",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-19",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-20",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-23",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-24",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-25",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-26",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-27",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-02",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-03",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-04",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-05",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-06",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-09",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-10",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-11",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-12",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-13",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-23",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-24",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-25",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-26",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-27",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-30",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-31",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-01",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-02",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-07",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-08",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-09",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-10",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-13",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-14",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-15",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-16",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-17",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-20",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-21",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-22",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-23",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-24",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-27",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-28",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-29",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-30",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-01",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-04",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-05",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-06",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-07",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-08",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-11",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-12",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-13",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-14",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-15",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-19",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-20",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-21",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-22",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-25",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-26",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-27",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-28",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-29",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-01",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-02",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-03",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-04",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-05",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-08",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-09",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-10",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-11",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-12",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-15",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-16",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-24",
+          "cycleDay": 2,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "boardName": "YRDSB Secondary",
+      "schoolYear": "2025-2026",
+      "sourceFilename": "yrdsb_secondary_2025_2026.csv",
+      "notes": "Bundled derived calendar from the official YRDSB secondary school-year feed",
+      "entries": [
+        {
+          "date": "2025-09-02",
+          "cycleDay": 1,
+          "notes": "First day of classes; derived Day 1/Day 2 sequence from official YRDSB secondary calendar"
+        },
+        {
+          "date": "2025-09-03",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-04",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-05",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-08",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-09",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-10",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-11",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-12",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-15",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-16",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-17",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-18",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-19",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-22",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-23",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-24",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-25",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-29",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-09-30",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-01",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-02",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-03",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-06",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-07",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-08",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-09",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-10",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-14",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-15",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-16",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-17",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-20",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-21",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-22",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-23",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-27",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-28",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-29",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-30",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-10-31",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-03",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-04",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-05",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-06",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-07",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-10",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-11",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-12",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-13",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-14",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-17",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-18",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-19",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-20",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-24",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-25",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-26",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-27",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-11-28",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-01",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-02",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-03",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-04",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-05",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-08",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-09",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-10",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-11",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-12",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-15",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-16",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-17",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-18",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2025-12-19",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-05",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-06",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-07",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-08",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-09",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-12",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-13",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-14",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-15",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-16",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-19",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-20",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-21",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-22",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-23",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-26",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-27",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-28",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-01-29",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-02",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-03",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-04",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-05",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-06",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-09",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-10",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-11",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-12",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-13",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-17",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-18",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-19",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-20",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-23",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-24",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-25",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-26",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-02-27",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-02",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-03",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-04",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-05",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-06",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-09",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-10",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-11",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-12",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-13",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-23",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-24",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-25",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-26",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-27",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-30",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-03-31",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-01",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-02",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-07",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-08",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-09",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-10",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-13",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-14",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-15",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-16",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-17",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-20",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-21",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-22",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-23",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-24",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-27",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-28",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-29",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-04-30",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-01",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-05",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-06",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-07",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-08",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-11",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-12",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-13",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-14",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-15",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-19",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-20",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-21",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-22",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-25",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-26",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-27",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-28",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-05-29",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-01",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-02",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-03",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-04",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-05",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-08",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-09",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-10",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-11",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-12",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-15",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-16",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-17",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-18",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-19",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-22",
+          "cycleDay": 1,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-23",
+          "cycleDay": 2,
+          "notes": ""
+        },
+        {
+          "date": "2026-06-24",
+          "cycleDay": 1,
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}
